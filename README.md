@@ -8,6 +8,8 @@
 
 Minimal and flexible package to extend Sanctum to have refresh token as well.
 
+> Note: Unmaintained. I am not longer use laravel nowadays.
+
 ## Installation
 
 You can install the package via composer:
